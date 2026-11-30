@@ -22,5 +22,5 @@ group :test do
   gem 'simplecov-cobertura'
 
   gem 'rack-test'
-  gem 'webmock', '~> 3.0'
+  gem 'webmock', '~> 4.0'
 end
